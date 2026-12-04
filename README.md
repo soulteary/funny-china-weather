@@ -27,7 +27,7 @@
 
 ## 安装与快速开始
 
-需要 **Go 1.27.3 或更高版本**。
+需要 **Go 1.27.4 或更高版本**。
 
 ```sh
 go get github.com/soulteary/funny-china-weather@v0.4.0
@@ -231,7 +231,7 @@ go vet ./...
 go test -tags integration -run 'Integration$' -count=1 .
 ```
 
-CI 在 Linux 上使用 Go 1.27.3，运行离线测试、竞态检测、静态检查，并交叉编译 Windows 和 macOS 版本。手动工作流可以开启真实服务测试。
+CI 在 Linux 上使用 Go 1.27.4，运行离线测试、竞态检测、静态检查，并交叉编译 Windows 和 macOS 版本。手动工作流可以开启真实服务测试。
 
 [Go Test Report Action](https://github.com/soulteary/go-test-report-action) 和 [Go Report Card Action](https://github.com/soulteary/goreportcard-action) 生成覆盖率与质量报告。报告覆盖主包、Flare 缓存示例和图标画廊示例，可通过顶部徽章查看。PR 的报告和原始结果保存在工作流产物中；默认分支验证成功且提交未变化时，CI 自动更新报告文件。PR 和标签构建不会回写报告。
 
