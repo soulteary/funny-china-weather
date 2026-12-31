@@ -27,13 +27,13 @@ The animation below shows clear skies by day and night, clouds, showers, heavy s
 
 ## Installation and quick start
 
-Requires **Go 1.27.4 or later**.
+Requires **Go 1.27.5 or later**.
 
 ```sh
-go get github.com/soulteary/funny-china-weather@v0.4.0
+go get github.com/soulteary/funny-china-weather@v0.4.1
 ```
 
-The examples below target v0.4.0.
+The examples below target v0.4.1.
 
 **Follow the location selection in [Tencent Weather](https://tianqi.qq.com/)**: search, select a specific city, district, or county, and retain its province/city/county fields. Check parent regions to distinguish places with the same name.
 
@@ -231,7 +231,7 @@ With dependencies available locally, `GOPROXY=off go test ./...` checks offline 
 go test -tags integration -run 'Integration$' -count=1 .
 ```
 
-CI uses Go 1.27.4 on Linux, runs offline tests, race detection, and static checks, and cross-compiles for Windows and macOS. Manual workflow runs can enable live provider tests.
+CI uses Go 1.27.5 on Linux, runs offline tests, race detection, and static checks, and cross-compiles for Windows and macOS. Manual workflow runs can enable live provider tests.
 
 [Go Test Report Action](https://github.com/soulteary/go-test-report-action) and [Go Report Card Action](https://github.com/soulteary/goreportcard-action) generate coverage and quality reports for the library, Flare cache example, and SVG gallery example. Use the badges above to view reports. PR reports and raw results are workflow artifacts; CI updates report files after default-branch validation succeeds and the tested commit is still current. PR and tag builds never write reports back.
 

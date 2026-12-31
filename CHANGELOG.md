@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## v0.4.1
+
+- Update the minimum Go version and CI to Go 1.27.5. Refresh the workflow dependencies.
+
 ## v0.4.0
 
 See the [release notes](docs/releases/v0.4.0.md) for location-input migration.
