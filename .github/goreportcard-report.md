@@ -4,15 +4,15 @@
 
 | Metric | Value |
 | ------ | ----- |
-| Files | 46 |
+| Files | 45 |
 | Issues | 0 |
 
 ## Checks
 
 | Check | Score |
 | ----- | ----- |
-| gofmt | 100% |
 | go_vet | 100% |
+| gofmt | 100% |
 | gocyclo | 100% |
 | ineffassign | 100% |
 | license | 100% |
